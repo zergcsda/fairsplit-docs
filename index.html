@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FairSplit — Offline Bill Splitting & Receipt Scanner</title>
+  <meta name="description" content="Split dinner bills, group trips, and roommate expenses offline. No daily limits, no ads, snap receipts by dish, and share summaries with friends.">
+  <style>
+    :root {
+      --bg: #F5F7FA;
+      --surface: #FFFFFF;
+      --border: rgba(15, 23, 42, 0.08);
+      --text: #0F172A;
+      --muted: #64748B;
+      --brand: #0D9488;
+      --brand-soft: #CCFBF1;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0B0F14;
+        --surface: #151C24;
+        --border: rgba(248, 250, 252, 0.10);
+        --text: #F8FAFC;
+        --muted: #94A3B8;
+        --brand: #2DD4BF;
+        --brand-soft: rgba(45, 212, 191, 0.16);
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Hiragino Sans", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 24px 0; border-bottom: 1px solid var(--border);
+    }
+    .brand { font-weight: 700; font-size: 1.12rem; color: var(--text); text-decoration: none; display: flex; align-items: center; gap: 10px; }
+    .mark { width: 12px; height: 12px; border-radius: 4px; background: var(--brand); }
+    nav { display: flex; gap: 22px; font-size: 0.94rem; }
+    nav a { color: var(--muted); text-decoration: none; }
+    nav a:hover, nav a.active { color: var(--text); }
+    .hero { padding: 72px 0 56px; text-align: center; }
+    .pill {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: var(--brand-soft); color: var(--brand);
+      font-size: 0.85rem; font-weight: 600; margin-bottom: 22px;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 18px; }
+    .subtitle { max-width: 640px; margin: 0 auto 32px; color: var(--muted); font-size: 1.06rem; }
+    .cta-row { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 13px 24px; border-radius: 12px; font-weight: 600; font-size: 0.95rem; text-decoration: none; }
+    .btn-primary { background: var(--brand); color: #042F2E; }
+    .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; padding: 20px 0 64px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 24px; }
+    .card h2 { font-size: 1.06rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.94rem; }
+    footer {
+      border-top: 1px solid var(--border); padding: 28px 0 44px;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+      color: var(--muted); font-size: 0.88rem;
+    }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html"><span class="mark"></span>FairSplit</a>
+      <nav>
+        <a class="active" href="index.html">Overview</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="pill">Offline-Ready · No Daily Caps · No Sign-In Required</div>
+        <h1>Split Trips &amp; Dinners.<br>Keep Every Friend in Sync.</h1>
+        <p class="subtitle">
+          Track unlimited group expenses offline, scan restaurant receipts dish by dish with automatic tax and tip splitting, and share clear settlement cards that friends can read without installing an app.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="support.html">Support &amp; FAQ</a>
+          <a class="btn btn-secondary" href="privacy.html">Privacy Policy</a>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <h2>Unlimited Offline Ledger</h2>
+          <p>Start a dinner, trip, or roommate ledger in seconds—no account required, no daily entry caps, and no countdown ads.</p>
+        </article>
+        <article class="card">
+          <h2>Snap &amp; Tap Receipt Split</h2>
+          <p>On-device OCR extracts every line item so you can assign dishes to people and split tax and tip proportionally in seconds.</p>
+        </article>
+        <article class="card">
+          <h2>Minimum-Transfer Settlement</h2>
+          <p>Mix multiple currencies on international trips and settle everyone's balances in the fewest possible transfers.</p>
+        </article>
+        <article class="card">
+          <h2>No-App Summary Sharing</h2>
+          <p>Export crisp settlement cards or read-only summary pages to your group chat so everyone can verify every penny.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 FairSplit. All rights reserved.</span>
+      <span>Contact: <a href="mailto:support@keepsub.com">support@keepsub.com</a></span>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — FairSplit</title>
+  <style>
+    :root {
+      --bg: #F5F7FA;
+      --surface: #FFFFFF;
+      --border: rgba(15, 23, 42, 0.08);
+      --text: #0F172A;
+      --muted: #64748B;
+      --brand: #0D9488;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0B0F14;
+        --surface: #151C24;
+        --border: rgba(248, 250, 252, 0.10);
+        --text: #F8FAFC;
+        --muted: #94A3B8;
+        --brand: #2DD4BF;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 24px 0; border-bottom: 1px solid var(--border);
+    }
+    .brand { font-weight: 700; font-size: 1.1rem; color: var(--text); text-decoration: none; }
+    nav { display: flex; gap: 22px; font-size: 0.94rem; }
+    nav a { color: var(--muted); text-decoration: none; }
+    nav a:hover, nav a.active { color: var(--text); }
+    main { padding: 48px 0 64px; }
+    h1 { font-size: 2rem; margin-bottom: 8px; letter-spacing: -0.02em; }
+    .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 28px; }
+    .highlight {
+      background: var(--surface); border: 1px solid var(--border);
+      border-left: 3px solid var(--brand); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 28px;
+    }
+    h2 { font-size: 1.18rem; margin: 28px 0 10px; }
+    p, li { color: var(--muted); font-size: 0.96rem; margin-bottom: 12px; }
+    ul { padding-left: 20px; }
+    a { color: var(--brand); }
+    footer {
+      border-top: 1px solid var(--border); padding: 24px 0 40px;
+      color: var(--muted); font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">FairSplit</a>
+      <nav>
+        <a href="index.html">Overview</a>
+        <a class="active" href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Effective Date: December 2026</p>
+
+      <div class="highlight">
+        <strong>Privacy First:</strong> FairSplit stores your groups, expenses, and receipt scans locally on your device. No account is required, and we do not track you across apps or sell personal data.
+      </div>
+
+      <h2>1. Local-First Data Storage</h2>
+      <p>Your ledgers, member nicknames, expenses, and settlement summaries are stored locally on your device. FairSplit does not require registration and does not embed third-party ad networks or behavioral trackers.</p>
+
+      <h2>2. Camera, Photos &amp; Receipt OCR</h2>
+      <ul>
+        <li><strong>Camera &amp; Photo Library:</strong> Used only when you choose to scan a receipt or save a settlement image card.</li>
+        <li><strong>On-Device OCR:</strong> Standard receipt text recognition runs locally on your device using Apple Vision. If you ever choose an optional cloud-assisted parse for a complex receipt, the app asks for your explicit confirmation first.</li>
+      </ul>
+
+      <h2>3. No Payment Processing</h2>
+      <p>FairSplit is strictly a bill-splitting calculator and ledger. It does not collect banking details, process payments, or hold user funds.</p>
+
+      <h2>4. In-App Purchases</h2>
+      <p>Optional Pro upgrades are handled directly by Apple via StoreKit 2. We never see or store your payment card details.</p>
+
+      <h2>5. Contact Us</h2>
+      <p>Questions about privacy? Email us at <a href="mailto:support@keepsub.com">support@keepsub.com</a>.</p>
+    </main>
+
+    <footer>
+      © 2026 FairSplit · <a href="mailto:support@keepsub.com">support@keepsub.com</a>
+    </footer>
+  </div>
+</body>
+</html>
